@@ -1,0 +1,14 @@
+streamlit>=1.35,<2
+numpy
+pandas
+matplotlib
+pillow
+opencv-contrib-python-headless
+scikit-image
+scikit-learn
+plotly
+torch
+torchvision
+diffusers
+transformers
+accelerate
